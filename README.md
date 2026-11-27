@@ -9,12 +9,6 @@
 <div align="center">
 
 
-### I am a Software Engineer focused on Security and Identity. 
-
-work at the intersection of high-performance development and Offensive Cybersecurity. 
-
-My goal is to build resilient and “Secure-by-Design” architectures, while advocating for best practices in the community and promoting open-source technologies.
-
 </p>
 
 ---
@@ -83,6 +77,12 @@ My goal is to build resilient and “Secure-by-Design” architectures, while ad
 
   
 ```
+ I am a Software Engineer focused on Security and Identity. 
+
+work at the intersection of high-performance development and Offensive Cybersecurity. 
+
+My goal is to build resilient and “Secure-by-Design” architectures, while advocating for best practices in the community and promoting open-source technologies.
+
 ╔══════════════════════════════════════════════════════════════════════════════╗
 ║                                                                              ║
 ╠══════════════════════════════════════════════════════════════════════════════╣
