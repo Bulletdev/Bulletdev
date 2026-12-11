@@ -55,8 +55,6 @@
 </details>
 -->
 
----
-
 <div align="center">
 
 <details>
@@ -102,7 +100,6 @@ My goal is to build resilient and “Secure-by-Design” architectures, while ad
 
 </details>
 </div>
----
 
 <div align="center">
   <code>▓▒░ · © 2026 MICHAEL "BULLET" DOUGLAS · ░▒▓</code>
