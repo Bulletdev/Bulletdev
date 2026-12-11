@@ -23,6 +23,8 @@
 
 </div>
 
+<!--
+
 ##  TechStack & Tools
 <div align="center">
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java"/>
@@ -51,6 +53,7 @@
 
 
 </details>
+-->
 
 ---
 
